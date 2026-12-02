@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-from pathlib import Path
 from collections import Counter
 
+from pathlib import Path
 input_path = Path(__file__).parent / "input"
 
 with open(input_path, encoding="utf-8") as f:
